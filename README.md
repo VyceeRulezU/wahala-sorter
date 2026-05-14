@@ -1,25 +1,49 @@
 # Wahala Sorter
 
-A drag-and-drop priority board for daily chaos, designed for the Lagos builder.
+**Sort the pile. Win the day.**
 
-## Features
-- **Three Columns**: Now, Soon, and Later for clear prioritization.
-- **Drag & Drop**: Native HTML5 Drag API for fast, library-free sorting.
-- **Add & Delete**: Quick task creation and one-click deletion.
-- **Utilitarian Design**: Flat, editorial-style layout with a calm newsprint palette.
-- **Independent Scrolling**: Columns scroll independently if the pile gets too high.
+[Repository](https://github.com/VyceeRulezU/wahala-sorter) | [Live Deployment](https://vyceerulezu.github.io/wahala-sorter/)
 
-## Tech Stack
-- **React** (Vite)
-- **TypeScript**
-- **Vanilla CSS**
-- **Native HTML5 Drag & Drop API**
+Wahala Sorter is a utilitarian, editorial-style priority board designed for builders in Lagos (and anywhere else) who wake up with a pile of "wahala" to sort. It's built for speed, focus, and clarity.
 
-## Getting Started
-1. Clone the repository.
-2. Run `npm install`.
-3. Run `npm run dev`.
-4. Open the local server in your browser.
+![Wahala Sorter App Screenshot](/public/screenshot.png)
 
-## The Mission
-Every builder in Lagos wakes up with a list. NEPA gone. Two client meetings. A pickup at the park. Three messages to reply. Real life is a pile of wahala, and the people who win the day are the ones who can sort the pile fast. This is the tool for them.
+## THE MISSION
+Every builder in Lagos wakes up with a list. NEPA gone. Two client meetings. A pickup at the park. Three messages to reply. Real life is a pile of wahala, and the people who win the day are the ones who can sort the pile fast. This tool is built to be useful, not just "pretty."
+
+## 🚀 Key Features
+- **Three-Column Prioritization**: Sort tasks into **Now**, **Soon**, and **Later**.
+- **Native Drag-and-Drop**: Fast, library-free interaction using the HTML5 Drag & Drop API.
+- **Editorial Aesthetic**: A newsprint-inspired design with a calm, focused color palette.
+- **Independent Scrolling**: Columns scroll independently so you can manage even the tallest piles of tasks.
+- **Timestamp Tracking**: See exactly how long ago each task was added.
+
+## 🛠️ Tech Stack
+- **React 18** with **Vite** for blazing fast development.
+- **TypeScript** for rock-solid type safety.
+- **Vanilla CSS** with CSS Variables for a custom, light-weight design system.
+- **Native HTML5 Drag API** for a dependency-free experience.
+
+## 📦 Project Structure
+- `src/components`: Reusable UI pieces (TaskCards, Columns, Forms).
+- `src/hooks`: The core "brain" of the app (`useTasks`).
+- `src/styles`: Modular CSS files for layout, cards, and forms.
+- `src/types`: TypeScript definitions for tasks and columns.
+
+## 🏃 Quick Start
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+2. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+3. **Build for production**:
+   ```bash
+   npm run build
+   ```
+
+---
+
+*Designed for the hustle. Built for the sorters.*
