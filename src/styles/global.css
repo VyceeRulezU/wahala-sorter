@@ -1,0 +1,54 @@
+:root {
+  --bg-color: #F5F2EC;
+  --surface-color: #FFFFFF;
+  --border-color: #D8D3CA;
+  --text-primary: #1A1814;
+  --text-muted: #7A7570;
+
+  --accent-now: #E05C3A;
+  --accent-soon: #D4A017;
+  --accent-later: #4A7C6F;
+
+  --font-mono: 'DM Mono', monospace;
+  --font-sans: 'Sora', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  overflow: hidden; /* App is full viewport height */
+}
+
+h1, h2, h3, label {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-mono);
+}
+
+input, select {
+  font-family: var(--font-sans);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
